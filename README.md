@@ -12,6 +12,7 @@
 - **التقارير**: تصفية سجلات الحضور حسب الاجتماع أو التاريخ أو الشخص، وتصديرها إلى إكسل.
 - **المستخدمون**: حسابات مدير ومشغّل بصلاحيات مختلفة.
 - **التحديث التلقائي**: يتحقق التطبيق من وجود نسخة أحدث هنا، ويحمّلها ويثبّتها بضغطة.
+- الدخول بالبصمة، والوضعان الداكن والفاتح.
 - العربية افتراضياً، مع الإنجليزية.
 
 ## التثبيت
@@ -22,7 +23,7 @@
    - `LableQR-<الإصدار>-armeabi-v7a.apk`: للهواتف القديمة.
    - `LableQR-<الإصدار>-x86_64.apk`: للمحاكيات وبعض الأجهزة اللوحية.
 3. افتح الملف. إذا طلب أندرويد السماح بتثبيت التطبيقات من هذا المصدر، اسمح له ثم ارجع وأكمل التثبيت.
-4. سجّل الدخول بالحساب الافتراضي المكتوب في شاشة الدخول، ثم غيّر كلمة مروره من صفحة المستخدمين.
+4. سجّل الدخول بالحساب الافتراضي: اسم المستخدم `admin` وكلمة المرور `password`، ثم غيّر كلمة المرور من صفحة المستخدمين.
 
 إذا كانت عندك نسخة أقدم من 1.4.0، احذفها أولاً ثم ثبّت النسخة الجديدة. النسخ القديمة موقّعة بمفتاح مختلف، فلا يقبل أندرويد تثبيت الجديدة فوقها. حذف التطبيق يحذف البيانات المحفوظة في الهاتف، فصدّر التقارير التي تحتاجها قبل الحذف.
 
@@ -52,6 +53,7 @@ An Android app for checking people in to meetings with QR codes. This repository
 - **Reports**: filter attendance by meeting, date, or person, and export it to Excel.
 - **Users**: admin and operator accounts with different permissions.
 - **Automatic updates**: the app looks here for a newer version and downloads and installs it in one tap.
+- Fingerprint sign-in, and dark and light themes.
 - Arabic by default, with English.
 
 ## Installing
@@ -62,7 +64,7 @@ An Android app for checking people in to meetings with QR codes. This repository
    - `LableQR-<version>-armeabi-v7a.apk`: older phones.
    - `LableQR-<version>-x86_64.apk`: emulators and some tablets.
 3. Open the file. If Android asks to allow installs from this source, allow it, then go back and finish installing.
-4. Sign in with the default account shown on the sign-in screen, then change its password on the Users page.
+4. Sign in with the default account, username `admin` and password `password`, then change the password on the Users page.
 
 If you have a version older than 1.4.0, uninstall it first, then install the new one. Older versions were signed with a different key, so Android won't install the new one over them. Uninstalling deletes the data stored on the phone, so export any reports you need first.
 
