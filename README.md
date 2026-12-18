@@ -1,12 +1,13 @@
 # LableQR — تسجيل حضور الاجتماعات
 
-تطبيق أندرويد لتسجيل حضور الأشخاص في الاجتماعات برمز QR. هذا المستودع لنشر نسخ التطبيق فقط.
+تطبيق لتسجيل حضور الأشخاص في الاجتماعات برمز QR، لأندرويد ولويندوز. هذا المستودع لنشر نسخ التطبيق فقط.
 
-[تحميل أحدث نسخة](https://github.com/newcom0/Registration-meeting/releases/latest)
+[تحميل أحدث نسخة للهاتف](https://github.com/newcom0/Registration-meeting/releases/latest) · [نسخة سطح المكتب (ويندوز)](#نسخة-سطح-المكتب-ويندوز)
 
 ## ماذا يفعل التطبيق
 
 - **الأشخاص**: استيراد قائمة الأشخاص من ملف إكسل، أو إضافتهم وتعديلهم يدوياً. لكل شخص رمز QR خاص به، يمكن حفظه صورة أو مشاركته أو إرساله عبر واتساب.
+- **بطاقات PDF**: يصدّر المدير بطاقات QR للجميع أو لمجموعة أو للمحدّدين في ملف PDF جاهز للطباعة، تسع بطاقات في كل صفحة A4.
 - **الاجتماعات**: إنشاء الاجتماعات وتفعيلها أو إيقافها. اضغط على أي اجتماع لترى من حضر ومن لم يحضر، وصدّر القائمتين إلى إكسل.
 - **بوابة الحضور**: وجّه الكاميرا نحو رمز الشخص فيُسجَّل حضوره فوراً، ولا يتكرر التسجيل. يمكن أيضاً رفع صورة للرمز.
 - **التقارير**: تصفية سجلات الحضور حسب الاجتماع أو التاريخ أو الشخص، وتصديرها إلى إكسل.
@@ -33,21 +34,32 @@
 
 يمكنك أيضاً التحقق يدوياً من القائمة ⋮ ثم "عن التطبيق" ثم "التحقق من التحديثات".
 
+## نسخة سطح المكتب (ويندوز)
+
+نسخة لويندوز 10 و11 بنفس التصميم والميزات، مع الدخول بـ Windows Hello. نسخ سطح المكتب منشورة هنا أيضاً بوسم يبدأ بـ `desktop-v`، مثل [desktop-v2.0.0](https://github.com/newcom0/Registration-meeting/releases/tag/desktop-v2.0.0).
+
+1. حمّل `LableQR-Desktop-<الإصدار>-win-x64.zip` من [صفحة النسخ](https://github.com/newcom0/Registration-meeting/releases).
+2. فك الضغط في مجلد تستطيع الكتابة فيه، مثل `%LOCALAPPDATA%\Programs\LableQR`، ثم شغّل `LableQR.exe`. لا يحتاج تثبيت .NET.
+3. سجّل الدخول بـ `admin` وكلمة المرور `password`.
+
+يتحقق التطبيق من النسخ الأحدث ويحدّث نفسه في نفس المجلد، وتبقى البيانات في `%LOCALAPPDATA%\LableQR`.
+
 ## التحقق من الملفات
 
-مع كل نسخة ملف `SHA256SUMS.txt` فيه بصمة كل ملف APK، للتأكد من أن الملف المحمَّل سليم.
+مع كل نسخة ملف `SHA256SUMS.txt` فيه بصمة كل ملف، للتأكد من أن الملف المحمَّل سليم.
 
 ---
 
 # LableQR — meeting check-in
 
-An Android app for checking people in to meetings with QR codes. This repository only hosts the app's releases.
+An app for checking people in to meetings with QR codes, for Android and Windows. This repository only hosts the app's releases.
 
-[Download the latest version](https://github.com/newcom0/Registration-meeting/releases/latest)
+[Download the latest phone version](https://github.com/newcom0/Registration-meeting/releases/latest) · [Desktop version (Windows)](#desktop-version-windows)
 
 ## What it does
 
 - **People**: import a roster from Excel, or add and edit people by hand. Each person gets their own QR code, which you can save, share, or send over WhatsApp.
+- **PDF badges**: admins export QR badges for everyone, a group, or the selected people to a print-ready PDF, nine to an A4 page.
 - **Meetings**: create meetings and turn them on or off. Tap a meeting to see who attended and who didn't, and export both lists to Excel.
 - **Check-in gate**: point the camera at a person's code to check them in at once, never twice. You can also upload a photo of the code.
 - **Reports**: filter attendance by meeting, date, or person, and export it to Excel.
@@ -74,6 +86,16 @@ From 1.4.0 on, you don't need to download new versions by hand. When a new versi
 
 To check by hand: the ⋮ menu, then About, then Check for updates.
 
+## Desktop version (Windows)
+
+A Windows 10/11 version with the same design and features, plus Windows Hello sign-in. Desktop versions are published here too, with tags starting `desktop-v`, such as [desktop-v2.0.0](https://github.com/newcom0/Registration-meeting/releases/tag/desktop-v2.0.0).
+
+1. Download `LableQR-Desktop-<version>-win-x64.zip` from the [releases page](https://github.com/newcom0/Registration-meeting/releases).
+2. Unzip it into a folder you can write to, such as `%LOCALAPPDATA%\Programs\LableQR`, and run `LableQR.exe`. No .NET install needed.
+3. Sign in with `admin` and password `password`.
+
+The app checks for newer versions and updates itself in the same folder; data stays in `%LOCALAPPDATA%\LableQR`.
+
 ## Checking the files
 
-Each release includes `SHA256SUMS.txt` with the fingerprint of every APK, so you can confirm a download is intact.
+Each release includes `SHA256SUMS.txt` with the fingerprint of every file, so you can confirm a download is intact.
