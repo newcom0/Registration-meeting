@@ -4,6 +4,8 @@
 
 [تحميل أحدث نسخة للهاتف](https://github.com/newcom0/Registration-meeting/releases/latest) · [نسخة سطح المكتب (ويندوز)](#نسخة-سطح-المكتب-ويندوز)
 
+🎬 [مقطع شرح الاستخدام (أقل من دقيقة)](https://github.com/newcom0/Registration-meeting/releases/download/guide/LableQR-guide.mp4)
+
 ## ماذا يفعل التطبيق
 
 - **الأشخاص**: استيراد قائمة الأشخاص من ملف إكسل، أو إضافتهم وتعديلهم يدوياً. لكل شخص رمز QR خاص به، يمكن حفظه صورة أو مشاركته أو إرساله عبر واتساب.
@@ -64,6 +66,8 @@
 An app for checking people in to meetings with QR codes, for Android and Windows. This repository only hosts the app's releases.
 
 [Download the latest phone version](https://github.com/newcom0/Registration-meeting/releases/latest) · [Desktop version (Windows)](#desktop-version-windows)
+
+🎬 [How-to video (under a minute, Arabic)](https://github.com/newcom0/Registration-meeting/releases/download/guide/LableQR-guide.mp4)
 
 ## What it does
 
