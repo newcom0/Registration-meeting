@@ -8,6 +8,7 @@
 
 - **الأشخاص**: استيراد قائمة الأشخاص من ملف إكسل، أو إضافتهم وتعديلهم يدوياً. لكل شخص رمز QR خاص به، يمكن حفظه صورة أو مشاركته أو إرساله عبر واتساب.
 - **بطاقات PDF**: يصدّر المدير بطاقات QR للجميع أو لمجموعة أو للمحدّدين في ملف PDF جاهز للطباعة، تسع بطاقات في كل صفحة A4.
+- **المزامنة بين الهاتف وسطح المكتب**: يُربط الهاتف بسطح المكتب مرة واحدة برمز ربط، فيأخذ الأسماء والجلسات المفتوحة، ويرسل الحضور الذي سجّله ولو دون اتصال. يُدمج الحضور من عدة هواتف دون تكرار.
 - **الاجتماعات**: إنشاء الاجتماعات وتفعيلها أو إيقافها. اضغط على أي اجتماع لترى من حضر ومن لم يحضر، وصدّر القائمتين إلى إكسل.
 - **بوابة الحضور**: وجّه الكاميرا نحو رمز الشخص فيُسجَّل حضوره فوراً، ولا يتكرر التسجيل. يمكن أيضاً رفع صورة للرمز.
 - **التقارير**: تصفية سجلات الحضور حسب الاجتماع أو التاريخ أو الشخص، وتصديرها إلى إكسل.
@@ -44,6 +45,14 @@
 
 يتحقق التطبيق من النسخ الأحدث ويحدّث نفسه في نفس المجلد، وتبقى البيانات في `%LOCALAPPDATA%\LableQR`.
 
+### الربط بين الهاتف وسطح المكتب
+
+يحتاج سطح المكتب 2.1.0 أو أحدث، والهاتف 1.8.0 أو أحدث على أندرويد 10 أو أحدث.
+
+1. في سطح المكتب، يفتح المدير صفحة المزامنة فيظهر رمز ربط.
+2. في الهاتف: الإعدادات ← سطح المكتب، ثم اقرأ رمز الربط.
+3. بعدها يزامن الهاتف الأسماء والجلسات والحضور، ويمكن إلغاء ربط أي هاتف من سطح المكتب.
+
 ## التحقق من الملفات
 
 مع كل نسخة ملف `SHA256SUMS.txt` فيه بصمة كل ملف، للتأكد من أن الملف المحمَّل سليم.
@@ -60,6 +69,7 @@ An app for checking people in to meetings with QR codes, for Android and Windows
 
 - **People**: import a roster from Excel, or add and edit people by hand. Each person gets their own QR code, which you can save, share, or send over WhatsApp.
 - **PDF badges**: admins export QR badges for everyone, a group, or the selected people to a print-ready PDF, nine to an A4 page.
+- **Phone–desktop sync**: pair a phone with the desktop once by scanning a pairing code; the phone takes the people list and open sessions, and sends back the check-ins it recorded, even offline. Check-ins from several phones are merged without duplicates.
 - **Meetings**: create meetings and turn them on or off. Tap a meeting to see who attended and who didn't, and export both lists to Excel.
 - **Check-in gate**: point the camera at a person's code to check them in at once, never twice. You can also upload a photo of the code.
 - **Reports**: filter attendance by meeting, date, or person, and export it to Excel.
@@ -95,6 +105,14 @@ A Windows 10/11 version with the same design and features, plus Windows Hello si
 3. Sign in with `admin` and password `password`.
 
 The app checks for newer versions and updates itself in the same folder; data stays in `%LOCALAPPDATA%\LableQR`.
+
+### Pairing a phone with the desktop
+
+Needs desktop 2.1.0 or later and phone 1.8.0 or later on Android 10 or later.
+
+1. On the desktop, an admin opens the sync page, which shows a pairing code.
+2. On the phone: Settings › Desktop, then scan the pairing code.
+3. From then on the phone syncs people, sessions and check-ins; any phone can be unpaired from the desktop.
 
 ## Checking the files
 
